@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796374415809,
+  "updatedAt": 1796384113122,
   "devices": {
     "24d30551-ed8d-4142-b506-daf22c314635": {
-      "lastSeen": 1796374415100
+      "lastSeen": 1796384110821
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1796374415100
+      "at": 1796384110821
     },
     "14": {
       "attempts": 1,
@@ -44,11 +44,11 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796374415100
+      "at": 1796384110821
     },
     "205": {
-      "attempts": 1,
-      "bestMemory": "9.2 MB (Beats 90%)",
+      "attempts": 2,
+      "bestMemory": "9 MB (Beats 99%)",
       "bestRuntime": "0 ms (Beats 100%)",
       "date": "2026-12-04",
       "difficulty": "Easy",
@@ -57,13 +57,13 @@
       "language": "C++",
       "number": 205,
       "slug": "isomorphic-strings",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Hash Table",
         "String"
       ],
       "title": "Isomorphic Strings",
-      "at": 1796374415100
+      "at": 1796384110821
     }
   },
   "achievements": {
@@ -75,7 +75,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 3
+    "pushes": 4
   },
   "identity": {
     "installId": "2be23a8b-9bb4-4874-8001-ad33cc4925d9",
