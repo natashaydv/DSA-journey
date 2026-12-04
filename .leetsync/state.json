@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796373909366,
+  "updatedAt": 1796374135719,
   "devices": {
     "24d30551-ed8d-4142-b506-daf22c314635": {
-      "lastSeen": 1796373905913
+      "lastSeen": 1796374134959
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1796373905913
+      "at": 1796374134959
     },
     "14": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796373905913
+      "at": 1796374134959
     }
   },
   "achievements": {
