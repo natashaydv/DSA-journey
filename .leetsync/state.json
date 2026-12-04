@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796409024403,
+  "updatedAt": 1796409324549,
   "devices": {
     "24d30551-ed8d-4142-b506-daf22c314635": {
-      "lastSeen": 1796409022880
+      "lastSeen": 1796409322890
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1796409022880
+      "at": 1796409322890
     },
     "14": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796409022880
+      "at": 1796409322890
     },
     "205": {
       "attempts": 2,
@@ -63,11 +63,12 @@
         "String"
       ],
       "title": "Isomorphic Strings",
-      "at": 1796409022880
+      "at": 1796409322890
     }
   },
   "achievements": {
-    "first_blood": 1796363267580
+    "first_blood": 1796363267580,
+    "night_owl": 1796409025863
   },
   "sheets": {},
   "days": [
